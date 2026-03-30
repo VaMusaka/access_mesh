@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/mesh-core",
+  "crates/forwarding-core",
+  "crates/routing-core",
+  "crates/auth-core",
+  "crates/policy-core",
+  "crates/config-core",
+  "crates/shared",
+  "apps/host-agent",
+  "apps/client-app",
+]
