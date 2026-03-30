@@ -1,0 +1,11 @@
+[package]
+name = "host-agent"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+auth-core = { path = "../../crates/auth-core" }
+mesh-core = { path = "../../crates/mesh-core" }
+policy-core = { path = "../../crates/policy-core" }
+config-core = { path = "../../crates/config-core" }
+shared = { path = "../../crates/shared" }

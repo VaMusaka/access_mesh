@@ -1,0 +1,24 @@
+[package]
+name = "client-app"
+version = "0.1.3"
+edition = "2021"
+
+[dependencies]
+auth-core = { path = "../../crates/auth-core" }
+mesh-core = { path = "../../crates/mesh-core" }
+policy-core = { path = "../../crates/policy-core" }
+routing-core = { path = "../../crates/routing-core" }
+forwarding-core = { path = "../../crates/forwarding-core" }
+shared = { path = "../../crates/shared" }
+host-agent = { path = "../host-agent" }
+
+bincode = "1"
+
+# Step 7 UI scaffold (Tauri backend). React frontend is in `frontend/`.
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+
+once_cell = "1"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

@@ -1,0 +1,29 @@
+name: Build UI artifacts
+
+on:
+  workflow_dispatch:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build Linux .deb
+        run: |
+          cd portbridge/apps/client-app
+          ./build-linux-deb.sh
+
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build macOS .app
+        run: |
+          cd portbridge/apps/client-app
+          ./build-mac-app.sh

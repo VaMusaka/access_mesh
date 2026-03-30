@@ -1,0 +1,9 @@
+[package]
+name = "mesh-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+auth-core = { path = "../auth-core" }
+serde = { version = "1", features = ["derive"] }
+bincode = "1"

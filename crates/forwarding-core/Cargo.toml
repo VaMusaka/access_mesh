@@ -1,0 +1,10 @@
+[package]
+name = "forwarding-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+auth-core = { path = "../auth-core" }
+mesh-core = { path = "../mesh-core" }
+shared = { path = "../shared" }
+routing-core = { path = "../routing-core" }
